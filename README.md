@@ -2,9 +2,9 @@
 
 **KovexisFile** is a fast, safe Windows desktop utility that automatically organizes cluttered folders (Desktop, Downloads, Documents, or any custom folder) with a full **live preview before any file is moved** and one-click **Undo**.
 
-[[https://img.shields.io/github/v/release/skidka2021-commits/KovexisFile?label=Download&color=0095C8]](https://github.com/skidka2021-commits/KovexisFile/releases/latest)
-[[https://img.shields.io/github/downloads/skidka2021-commits/KovexisFile/total?color=00A878]](https://github.com/skidka2021-commits/KovexisFile/releases/latest)
-[https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-blue]
+<img width="1374" height="907" alt="image" src="https://github.com/user-attachments/assets/35caf920-ffe5-4458-a9b7-ce14f4e2b04a" />
+
+
 
 ## Download
 
